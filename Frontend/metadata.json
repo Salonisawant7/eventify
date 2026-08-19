@@ -1,0 +1,6 @@
+{
+  "name": "Eventify",
+  "description": "Modern Online Event Management System built with Angular and Spring Boot REST integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
